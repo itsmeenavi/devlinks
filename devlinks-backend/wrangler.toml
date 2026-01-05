@@ -1,0 +1,7 @@
+name = "devlinks-backend"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+FIRESTORE_API_KEY = "your-firestore-api-key-here"
+FIRESTORE_PROJECT_ID = "your-project-id-here"
